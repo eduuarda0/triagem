@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triagem e Agendamento UBS - Painel Administrativo</title>
+    <link rel="stylesheet" href="paineladmin.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">SUS Digital UBS</div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <a href="#" class="nav-item active">
+                        <span class="icon">📊</span>
+                        <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">📅</span>
+                        <span>Agendamentos</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">⏱️</span>
+                        <span>Prioridades</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">👥</span>
+                        <span>Fila de Triagem</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">📄</span>
+                        <span>Relatórios</span>
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <h3 class="section-title">GESTÃO</h3>
+                    <a href="#" class="nav-item">
+                        <span class="icon">📦</span>
+                        <span>Estoque</span>
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">👨‍⚕️</span>
+                        <span>Profissionais</span>
+                    </a>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="user-avatar">DR</div>
+                    <div class="user-details">
+                        <p class="user-name">Dr. Ricardo Silva</p>
+                        <p class="user-role">UBS Central</p>
+                    </div>
+                </div>
+                <button class="btn-new-consultation">Nova Consulta</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="main-header">
+                <h1>Painel Administrativo</h1>
+                <p class="header-subtitle">Bem-vindo de volta. Aqui estão seus resumos operacional de hoje.</p>
+                <span class="date">24 de Maio, 2024</span>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content">
+                <!-- Top Section: Weekly Attendance + Status Staff -->
+                <div class="top-section">
+                    <!-- Weekly Attendance -->
+                    <div class="card">
+                        <h2 class="card-title">Atendimentos Semanais</h2>
+                        <p class="card-subtitle">Volume de pacientes por dia da semana</p>
+                        <div class="time-filter">
+                            <select class="filter-dropdown">
+                                <option>últimos 7 dias</option>
+                            </select>
+                        </div>
+                        <div class="chart-container">
+                            <div class="chart-bar" style="height: 40%;"></div>
+                            <div class="chart-bar" style="height: 60%;"></div>
+                            <div class="chart-bar" style="height: 75%;"></div>
+                            <div class="chart-bar" style="height: 50%;"></div>
+                            <div class="chart-bar" style="height: 55%;"></div>
+                            <div class="chart-bar" style="height: 70%;"></div>
+                            <div class="chart-bar" style="height: 45%;"></div>
+                        </div>
+                        <div class="chart-labels">
+                            <span>Seg</span>
+                            <span>Ter</span>
+                            <span>Qua</span>
+                            <span>Qui</span>
+                            <span>Sex</span>
+                            <span>Sab</span>
+                            <span>Dom</span>
+                        </div>
+                    </div>
+
+                    <div class="right-column">
+                        <div class="card">
+                            <h2 class="card-title">Status Staff</h2>
+                            <div class="staff-list">
+                                <div class="staff-item">
+                                    <div class="staff-avatar online">M</div>
+                                    <div class="staff-info">
+                                        <p class="staff-name">Dr. Marcos</p>
+                                        <p class="staff-status">online</p>
+                                    </div>
+                                </div>
+                                <div class="staff-item">
+                                    <div class="staff-avatar online">A</div>
+                                    <div class="staff-info">
+                                        <p class="staff-name">Dra. Ana Luiza</p>
+                                        <p class="staff-status">online</p>
+                                    </div>
+                                </div>
+                                <div class="staff-item">
+                                    <div class="staff-avatar absent">J</div>
+                                    <div class="staff-info">
+                                        <p class="staff-name">Enf. Julia</p>
+                                        <p class="staff-status">ausente</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="#" class="see-more">Ver escala completa</a>
+                        </div>
+
+                        <!-- Total do Dia -->
+                        <div class="card total-card">
+                            <div class="total-content">
+                                <p class="total-label">TOTAL DO DIA</p>
+                                <p class="total-number">142</p>
+                                <p class="total-subtitle">Pacientes agendados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Critical Stock Section -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Estoque Crítico</h2>
+                        <p class="card-subtitle">Insumos e Medicamentos com baixa disponibilidade</p>
+                        <button class="btn-request">⬇️ Gerar Pedido</button>
+                    </div>
+                    
+                    <div class="stock-grid">
+                        <!-- Vaccine Item -->
+                        <div class="stock-item">
+                            <div class="stock-header">
+                                <p class="stock-name">Vacina Influenza</p>
+                                <span class="alert-icon">⚠️</span>
+                            </div>
+                            <div class="stock-code">Lote: 2024-01</div>
+                            <div class="stock-progress">
+                                <div class="progress-bar" style="width: 20%;"></div>
+                            </div>
+                            <div class="stock-info">
+                                <span>12 doses restantes</span>
+                                <span class="min-label">Mín. 100</span>
+                            </div>
+                        </div>
+
+                        <!-- Medicine Item -->
+                        <div class="stock-item">
+                            <div class="stock-header">
+                                <p class="stock-name">Amoxicilina 500mg</p>
+                                <span class="alert-icon">⚠️</span>
+                            </div>
+                            <div class="stock-code">Lote: 001-01</div>
+                            <div class="stock-progress">
+                                <div class="progress-bar" style="width: 35%;"></div>
+                            </div>
+                            <div class="stock-info">
+                                <span>48 frascos restantes</span>
+                                <span class="min-label">Mín. 50</span>
+                            </div>
+                        </div>
+
+                        <!-- Physiological Item -->
+                        <div class="stock-item">
+                            <div class="stock-header">
+                                <p class="stock-name">Soro Fisiológico 0,9%</p>
+                                <span class="alert-icon">✓</span>
+                            </div>
+                            <div class="stock-code">Lote: 450-02</div>
+                            <div class="stock-progress">
+                                <div class="progress-bar ok" style="width: 80%;"></div>
+                            </div>
+                            <div class="stock-info">
+                                <span>230 unid restantes</span>
+                                <span class="min-label">Mín. 60</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="card">
+                    <h2 class="card-title">Atividades Recentes do Sistema</h2>
+                    <table class="activity-table">
+                        <thead>
+                            <tr>
+                                <th>TIPO</th>
+                                <th>DESCRIÇÃO</th>
+                                <th>USUÁRIO</th>
+                                <th>DATA/HORA</th>
+                                <th>STATUS</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="activity-icon">📅</span></td>
+                                <td>Novo Agendamento: Pediatria</td>
+                                <td>Triagem UBS</td>
+                                <td>Hoje, 09:45</td>
+                                <td><span class="badge success">ATIVADO</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="activity-icon">📦</span></td>
+                                <td>Saída de Estoque: Dipirona Gotas</td>
+                                <td>Farmácia Setor B</td>
+                                <td>Hoje, 09:32</td>
+                                <td><span class="badge success">ATIVADO</span></td>
+                            </tr>
+                            <tr>
+                                <td><span class="activity-icon">🚨</span></td>
+                                <td>Alerta: Nível Crítico Vacina BCD</td>
+                                <td>Sistema Central</td>
+                                <td>Hoje, 08:15</td>
+                                <td><span class="badge urgent">URGENTE</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <span>SUS Digital © 2024 - Ministério da Saúde</span>
+                <div class="footer-links">
+                    <a href="#">Privacidade</a>
+                    <a href="#">Termos de Uso</a>
+                    <a href="#">Portal Gov.br</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
